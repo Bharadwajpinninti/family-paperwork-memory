@@ -1,0 +1,24 @@
+
+Test papers: 92.0% of 50
+rows = truth, columns = guess: bill, insurance, other, receipt, warranty
+[[ 9  0  0  1  0]
+ [ 0 10  0  0  0]
+ [ 0  0 10  0  0]
+ [ 3  0  0  7  0]
+ [ 0  0  0  0 10]]
+
+Layouts seen in training: 100.0% of 15
+rows = truth, columns = guess: bill, insurance, other, receipt, warranty
+[[3 0 0 0 0]
+ [0 3 0 0 0]
+ [0 0 3 0 0]
+ [0 0 0 3 0]
+ [0 0 0 0 3]]
+
+Layouts never seen: 88.6% of 35
+rows = truth, columns = guess: bill, insurance, other, receipt, warranty
+[[6 0 0 1 0]
+ [0 7 0 0 0]
+ [0 0 7 0 0]
+ [3 0 0 4 0]
+ [0 0 0 0 7]]

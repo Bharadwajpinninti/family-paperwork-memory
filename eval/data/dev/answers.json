@@ -1,0 +1,342 @@
+[
+ {
+  "file": "000.jpg",
+  "look": "clean",
+  "layout": "other-0",
+  "unseen_layout": false,
+  "answers": {
+   "paper_type": "other",
+   "item": null,
+   "shop": "Sample Housing Society",
+   "amount": null,
+   "purchase_date": "2025-05-29",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "001.jpg",
+  "look": "photo",
+  "layout": "warranty-2",
+  "unseen_layout": false,
+  "answers": {
+   "paper_type": "warranty",
+   "item": "Gas Stove 3 Burner",
+   "shop": "Sample Kitchen Co",
+   "amount": null,
+   "purchase_date": "2026-01-21",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": 24,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "002.jpg",
+  "look": "photo",
+  "layout": "warranty-0",
+  "unseen_layout": false,
+  "answers": {
+   "paper_type": "warranty",
+   "item": "Water Purifier",
+   "shop": "Sample Kitchen Co",
+   "amount": null,
+   "purchase_date": "2024-01-04",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": 36,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "003.jpg",
+  "look": "hard",
+  "layout": "bill-2",
+  "unseen_layout": false,
+  "answers": {
+   "paper_type": "bill",
+   "item": "Water",
+   "shop": "Sample City Water Works",
+   "amount": "56407.54",
+   "purchase_date": "2025-07-31",
+   "due_date": "2025-08-12",
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": true
+  }
+ },
+ {
+  "file": "004.pdf",
+  "look": "pdf",
+  "layout": "bill-0",
+  "unseen_layout": false,
+  "answers": {
+   "paper_type": "bill",
+   "item": "Broadband",
+   "shop": "Example Fibre Net",
+   "amount": "17253.96",
+   "purchase_date": "2025-03-24",
+   "due_date": "2025-04-04",
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": false
+  }
+ },
+ {
+  "file": "005.jpg",
+  "look": "clean",
+  "layout": "insurance-0",
+  "unseen_layout": false,
+  "answers": {
+   "paper_type": "insurance",
+   "item": "Health Insurance",
+   "shop": "Dummy General Insurance",
+   "amount": "38342.92",
+   "purchase_date": "2024-04-15",
+   "due_date": null,
+   "expiry_date": "2025-04-15",
+   "warranty_months": null,
+   "is_paid": false
+  }
+ },
+ {
+  "file": "006.jpg",
+  "look": "photo",
+  "layout": "bill-1",
+  "unseen_layout": false,
+  "answers": {
+   "paper_type": "bill",
+   "item": "Electricity",
+   "shop": "Dummy State Power Board",
+   "amount": "56694.28",
+   "purchase_date": "2025-12-17",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": false
+  }
+ },
+ {
+  "file": "007.jpg",
+  "look": "photo",
+  "layout": "receipt-0",
+  "unseen_layout": false,
+  "answers": {
+   "paper_type": "receipt",
+   "item": "Cotton Kurta",
+   "shop": "Sample Home Store",
+   "amount": "57195.16",
+   "purchase_date": "2025-12-01",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": true
+  }
+ },
+ {
+  "file": "008.jpg",
+  "look": "hard",
+  "layout": "warranty-1",
+  "unseen_layout": false,
+  "answers": {
+   "paper_type": "warranty",
+   "item": "Water Purifier",
+   "shop": "Sample Kitchen Co",
+   "amount": null,
+   "purchase_date": "2024-10-22",
+   "due_date": null,
+   "expiry_date": "2026-04-22",
+   "warranty_months": 18,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "009.pdf",
+  "look": "pdf",
+  "layout": "other-0",
+  "unseen_layout": false,
+  "answers": {
+   "paper_type": "other",
+   "item": null,
+   "shop": "Dummy Public School",
+   "amount": null,
+   "purchase_date": "2024-08-06",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "010.jpg",
+  "look": "clean",
+  "layout": "insurance-1",
+  "unseen_layout": false,
+  "answers": {
+   "paper_type": "insurance",
+   "item": "Car Insurance",
+   "shop": "Dummy General Insurance",
+   "amount": "54721.32",
+   "purchase_date": "2025-04-07",
+   "due_date": "2025-04-19",
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": true
+  }
+ },
+ {
+  "file": "011.jpg",
+  "look": "photo",
+  "layout": "insurance-2",
+  "unseen_layout": false,
+  "answers": {
+   "paper_type": "insurance",
+   "item": "Health Insurance",
+   "shop": "Sample Life Assurance",
+   "amount": "5981.42",
+   "purchase_date": "2025-01-09",
+   "due_date": null,
+   "expiry_date": "2026-01-09",
+   "warranty_months": null,
+   "is_paid": true
+  }
+ },
+ {
+  "file": "012.jpg",
+  "look": "photo",
+  "layout": "receipt-1",
+  "unseen_layout": false,
+  "answers": {
+   "paper_type": "receipt",
+   "item": "Mixer Grinder",
+   "shop": "Example Fashions",
+   "amount": "19481.18",
+   "purchase_date": "2024-06-18",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": 36,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "013.jpg",
+  "look": "hard",
+  "layout": "other-1",
+  "unseen_layout": false,
+  "answers": {
+   "paper_type": "other",
+   "item": null,
+   "shop": "Example Clinic",
+   "amount": null,
+   "purchase_date": "2025-06-27",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "014.pdf",
+  "look": "pdf",
+  "layout": "other-2",
+  "unseen_layout": false,
+  "answers": {
+   "paper_type": "other",
+   "item": null,
+   "shop": "Example Clinic",
+   "amount": null,
+   "purchase_date": "2024-01-28",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "015.jpg",
+  "look": "clean",
+  "layout": "insurance-0",
+  "unseen_layout": false,
+  "answers": {
+   "paper_type": "insurance",
+   "item": "Health Insurance",
+   "shop": "Sample Life Assurance",
+   "amount": "35901.50",
+   "purchase_date": "2026-04-12",
+   "due_date": null,
+   "expiry_date": "2027-04-12",
+   "warranty_months": null,
+   "is_paid": true
+  }
+ },
+ {
+  "file": "016.jpg",
+  "look": "photo",
+  "layout": "receipt-2",
+  "unseen_layout": false,
+  "answers": {
+   "paper_type": "receipt",
+   "item": "LED Television 43 inch",
+   "shop": "Dummy Electronics",
+   "amount": "15154.12",
+   "purchase_date": "2025-05-09",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": true
+  }
+ },
+ {
+  "file": "017.jpg",
+  "look": "photo",
+  "layout": "receipt-0",
+  "unseen_layout": false,
+  "answers": {
+   "paper_type": "receipt",
+   "item": "Mixer Grinder",
+   "shop": "Example Fashions",
+   "amount": "885.56",
+   "purchase_date": "2024-11-25",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": false
+  }
+ },
+ {
+  "file": "018.jpg",
+  "look": "hard",
+  "layout": "bill-0",
+  "unseen_layout": false,
+  "answers": {
+   "paper_type": "bill",
+   "item": "Electricity",
+   "shop": "Dummy State Power Board",
+   "amount": "28789.64",
+   "purchase_date": "2026-07-26",
+   "due_date": "2026-08-18",
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "019.pdf",
+  "look": "pdf",
+  "layout": "warranty-0",
+  "unseen_layout": false,
+  "answers": {
+   "paper_type": "warranty",
+   "item": "Refrigerator 253L",
+   "shop": "Sample Kitchen Co",
+   "amount": null,
+   "purchase_date": "2024-04-18",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": 36,
+   "is_paid": null
+  }
+ }
+]

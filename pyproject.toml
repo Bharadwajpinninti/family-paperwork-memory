@@ -1,0 +1,35 @@
+[project]
+name = "family-paperwork-memory"
+version = "0.1.0"
+description = "A private, local file cabinet for household papers"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "apscheduler>=3.11.4",
+    "fastapi>=0.168.5",
+    "httpx>=0.29.0",
+    "numpy>=2.5.5",
+    "ollama>=0.6.5",
+    "pandas>=3.1.2",
+    "pillow>=13.0.0",
+    "pydantic>=2.14.4",
+    "pypdfium2>=5.16.1",
+    "pytesseract>=0.3.13",
+    "python-dotenv>=1.2.5",
+    "python-multipart>=0.0.37",
+    "scikit-learn>=1.10.0",
+    "streamlit>=1.69.0",
+    "uvicorn>=0.58.0",
+]
+
+[tool.uv]
+package = false
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+
+[dependency-groups]
+dev = [
+    "fpdf2>=2.9.0",
+    "pytest>=9.2.0",
+]

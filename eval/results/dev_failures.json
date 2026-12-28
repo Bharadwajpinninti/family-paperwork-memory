@@ -1,0 +1,29 @@
+[
+ {
+  "file": "001.jpg",
+  "look": "photo",
+  "layout": "warranty-2",
+  "field": "item",
+  "problem": "wrong",
+  "truth": "Gas Stove 3 Burner",
+  "got": "Model Gas Stove 3 Burmer"
+ },
+ {
+  "file": "003.jpg",
+  "look": "hard",
+  "layout": "bill-2",
+  "field": "amount",
+  "problem": "wrong",
+  "truth": "56407.54",
+  "got": "6407.54"
+ },
+ {
+  "file": "003.jpg",
+  "look": "hard",
+  "layout": "bill-2",
+  "field": "purchase_date",
+  "problem": "wrong",
+  "truth": "2025-07-31",
+  "got": "2028-07-31"
+ }
+]

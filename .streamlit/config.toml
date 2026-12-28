@@ -1,0 +1,11 @@
+[server]
+address = "127.0.0.1"
+port = 8501
+showEmailPrompt = false
+maxUploadSize = 15
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"

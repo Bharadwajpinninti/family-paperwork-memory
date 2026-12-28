@@ -1,0 +1,20 @@
+# Private files: never commit these
+private_data/
+*.db
+*.db-*
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+
+# macOS
+.DS_Store
+
+# Can be made again: uv run python -m eval.make_papers
+eval/data/train/
+eval/results/*_rows.json
+.claude/

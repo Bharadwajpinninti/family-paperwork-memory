@@ -1,0 +1,852 @@
+[
+ {
+  "file": "000.jpg",
+  "look": "clean",
+  "layout": "other-0",
+  "unseen_layout": false,
+  "answers": {
+   "paper_type": "other",
+   "item": null,
+   "shop": "Lakeview Residents Group",
+   "amount": null,
+   "purchase_date": "2026-05-25",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "001.jpg",
+  "look": "photo",
+  "layout": "insurance-1",
+  "unseen_layout": false,
+  "answers": {
+   "paper_type": "insurance",
+   "item": "Family Health Cover",
+   "shop": "Evergreen Assurance",
+   "amount": "26990.14",
+   "purchase_date": "2026-01-04",
+   "due_date": "2026-01-28",
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "002.jpg",
+  "look": "photo",
+  "layout": "receipt-1",
+  "unseen_layout": false,
+  "answers": {
+   "paper_type": "receipt",
+   "item": "Washing Machine 7kg",
+   "shop": "Orchid Furnishings",
+   "amount": "16458.02",
+   "purchase_date": "2026-07-07",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": 18,
+   "is_paid": true
+  }
+ },
+ {
+  "file": "003.jpg",
+  "look": "hard",
+  "layout": "insurance-3",
+  "unseen_layout": true,
+  "answers": {
+   "paper_type": "insurance",
+   "item": "Family Health Cover",
+   "shop": "Harbourline Insurance",
+   "amount": "43975.06",
+   "purchase_date": "2024-03-30",
+   "due_date": null,
+   "expiry_date": "2025-03-30",
+   "warranty_months": null,
+   "is_paid": false
+  }
+ },
+ {
+  "file": "004.pdf",
+  "look": "pdf",
+  "layout": "warranty-2",
+  "unseen_layout": false,
+  "answers": {
+   "paper_type": "warranty",
+   "item": "Split Air Conditioner 1.5T",
+   "shop": "Ironwood Tools",
+   "amount": null,
+   "purchase_date": "2024-03-14",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": 12,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "005.jpg",
+  "look": "clean",
+  "layout": "other-3",
+  "unseen_layout": true,
+  "answers": {
+   "paper_type": "other",
+   "item": null,
+   "shop": "Greenfield Library",
+   "amount": null,
+   "purchase_date": "2025-09-21",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "006.jpg",
+  "look": "photo",
+  "layout": "bill-3",
+  "unseen_layout": true,
+  "answers": {
+   "paper_type": "bill",
+   "item": "Electricity",
+   "shop": "Northwind Energy Supply",
+   "amount": "11876.70",
+   "purchase_date": "2024-09-11",
+   "due_date": "2024-09-25",
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": true
+  }
+ },
+ {
+  "file": "007.jpg",
+  "look": "photo",
+  "layout": "other-3",
+  "unseen_layout": true,
+  "answers": {
+   "paper_type": "other",
+   "item": null,
+   "shop": "Hilltop Primary School",
+   "amount": null,
+   "purchase_date": "2026-11-05",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "008.jpg",
+  "look": "hard",
+  "layout": "bill-4",
+  "unseen_layout": true,
+  "answers": {
+   "paper_type": "bill",
+   "item": "Mobile Postpaid",
+   "shop": "Tallpine Mobile",
+   "amount": "5868.14",
+   "purchase_date": "2024-01-27",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": false
+  }
+ },
+ {
+  "file": "009.pdf",
+  "look": "pdf",
+  "layout": "other-4",
+  "unseen_layout": true,
+  "answers": {
+   "paper_type": "other",
+   "item": null,
+   "shop": "Hilltop Primary School",
+   "amount": null,
+   "purchase_date": "2026-08-05",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "010.jpg",
+  "look": "clean",
+  "layout": "insurance-0",
+  "unseen_layout": false,
+  "answers": {
+   "paper_type": "insurance",
+   "item": "Home Insurance",
+   "shop": "Evergreen Assurance",
+   "amount": "29344.24",
+   "purchase_date": "2026-03-27",
+   "due_date": null,
+   "expiry_date": "2027-03-27",
+   "warranty_months": null,
+   "is_paid": false
+  }
+ },
+ {
+  "file": "011.jpg",
+  "look": "photo",
+  "layout": "receipt-3",
+  "unseen_layout": true,
+  "answers": {
+   "paper_type": "receipt",
+   "item": "Bluetooth Speaker",
+   "shop": "Orchid Furnishings",
+   "amount": "56942.64",
+   "purchase_date": "2024-07-31",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": true
+  }
+ },
+ {
+  "file": "012.jpg",
+  "look": "photo",
+  "layout": "receipt-0",
+  "unseen_layout": false,
+  "answers": {
+   "paper_type": "receipt",
+   "item": "Ceiling Fan",
+   "shop": "Copperfield Digital",
+   "amount": "2138.72",
+   "purchase_date": "2025-08-02",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": true
+  }
+ },
+ {
+  "file": "013.jpg",
+  "look": "hard",
+  "layout": "warranty-4",
+  "unseen_layout": true,
+  "answers": {
+   "paper_type": "warranty",
+   "item": "Microwave Oven",
+   "shop": "Ironwood Tools",
+   "amount": null,
+   "purchase_date": "2026-02-09",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "014.pdf",
+  "look": "pdf",
+  "layout": "bill-3",
+  "unseen_layout": true,
+  "answers": {
+   "paper_type": "bill",
+   "item": "Water",
+   "shop": "Riverbend Water Dept",
+   "amount": "63148.88",
+   "purchase_date": "2025-12-27",
+   "due_date": "2026-01-10",
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "015.jpg",
+  "look": "clean",
+  "layout": "bill-3",
+  "unseen_layout": true,
+  "answers": {
+   "paper_type": "bill",
+   "item": "Piped Gas",
+   "shop": "Bluebrook Gas Services",
+   "amount": "43579.76",
+   "purchase_date": "2026-09-16",
+   "due_date": "2026-10-11",
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": false
+  }
+ },
+ {
+  "file": "016.jpg",
+  "look": "photo",
+  "layout": "receipt-3",
+  "unseen_layout": true,
+  "answers": {
+   "paper_type": "receipt",
+   "item": "Bluetooth Speaker",
+   "shop": "Copperfield Digital",
+   "amount": "26458.52",
+   "purchase_date": "2025-04-15",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "017.jpg",
+  "look": "photo",
+  "layout": "insurance-4",
+  "unseen_layout": true,
+  "answers": {
+   "paper_type": "insurance",
+   "item": "Family Health Cover",
+   "shop": "Evergreen Assurance",
+   "amount": "8095.98",
+   "purchase_date": "2024-04-20",
+   "due_date": "2024-05-03",
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": false
+  }
+ },
+ {
+  "file": "018.jpg",
+  "look": "hard",
+  "layout": "receipt-2",
+  "unseen_layout": false,
+  "answers": {
+   "paper_type": "receipt",
+   "item": "Ceiling Fan",
+   "shop": "Copperfield Digital",
+   "amount": "49121.60",
+   "purchase_date": "2025-02-20",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": true
+  }
+ },
+ {
+  "file": "019.pdf",
+  "look": "pdf",
+  "layout": "insurance-4",
+  "unseen_layout": true,
+  "answers": {
+   "paper_type": "insurance",
+   "item": "Family Health Cover",
+   "shop": "Evergreen Assurance",
+   "amount": "65703.58",
+   "purchase_date": "2025-08-17",
+   "due_date": "2025-09-11",
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": true
+  }
+ },
+ {
+  "file": "020.jpg",
+  "look": "clean",
+  "layout": "bill-3",
+  "unseen_layout": true,
+  "answers": {
+   "paper_type": "bill",
+   "item": "Water",
+   "shop": "Riverbend Water Dept",
+   "amount": "32337.90",
+   "purchase_date": "2024-07-23",
+   "due_date": "2024-08-15",
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "021.jpg",
+  "look": "photo",
+  "layout": "other-4",
+  "unseen_layout": true,
+  "answers": {
+   "paper_type": "other",
+   "item": null,
+   "shop": "Greenfield Library",
+   "amount": null,
+   "purchase_date": "2025-02-25",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "022.jpg",
+  "look": "photo",
+  "layout": "other-4",
+  "unseen_layout": true,
+  "answers": {
+   "paper_type": "other",
+   "item": null,
+   "shop": "Hilltop Primary School",
+   "amount": null,
+   "purchase_date": "2024-02-26",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "023.jpg",
+  "look": "hard",
+  "layout": "warranty-4",
+  "unseen_layout": true,
+  "answers": {
+   "paper_type": "warranty",
+   "item": "Cordless Drill",
+   "shop": "Brightleaf Audio",
+   "amount": null,
+   "purchase_date": "2026-03-30",
+   "due_date": null,
+   "expiry_date": "2027-03-30",
+   "warranty_months": null,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "024.pdf",
+  "look": "pdf",
+  "layout": "bill-0",
+  "unseen_layout": false,
+  "answers": {
+   "paper_type": "bill",
+   "item": "Mobile Postpaid",
+   "shop": "Tallpine Mobile",
+   "amount": "28935.96",
+   "purchase_date": "2025-06-15",
+   "due_date": "2025-07-01",
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "025.jpg",
+  "look": "clean",
+  "layout": "insurance-2",
+  "unseen_layout": false,
+  "answers": {
+   "paper_type": "insurance",
+   "item": "Family Health Cover",
+   "shop": "Harbourline Insurance",
+   "amount": "30586.78",
+   "purchase_date": "2025-02-26",
+   "due_date": null,
+   "expiry_date": "2026-02-26",
+   "warranty_months": null,
+   "is_paid": false
+  }
+ },
+ {
+  "file": "026.jpg",
+  "look": "photo",
+  "layout": "insurance-3",
+  "unseen_layout": true,
+  "answers": {
+   "paper_type": "insurance",
+   "item": "Two Wheeler Insurance",
+   "shop": "Harbourline Insurance",
+   "amount": "22790.52",
+   "purchase_date": "2024-01-16",
+   "due_date": null,
+   "expiry_date": "2025-01-16",
+   "warranty_months": null,
+   "is_paid": false
+  }
+ },
+ {
+  "file": "027.jpg",
+  "look": "photo",
+  "layout": "bill-1",
+  "unseen_layout": false,
+  "answers": {
+   "paper_type": "bill",
+   "item": "Mobile Postpaid",
+   "shop": "Tallpine Mobile",
+   "amount": "25143.44",
+   "purchase_date": "2026-04-08",
+   "due_date": "2026-04-24",
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "028.jpg",
+  "look": "hard",
+  "layout": "warranty-3",
+  "unseen_layout": true,
+  "answers": {
+   "paper_type": "warranty",
+   "item": "Split Air Conditioner 1.5T",
+   "shop": "Ironwood Tools",
+   "amount": null,
+   "purchase_date": "2025-08-04",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": 12,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "029.pdf",
+  "look": "pdf",
+  "layout": "other-3",
+  "unseen_layout": true,
+  "answers": {
+   "paper_type": "other",
+   "item": null,
+   "shop": "Hilltop Primary School",
+   "amount": null,
+   "purchase_date": "2024-02-26",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "030.jpg",
+  "look": "clean",
+  "layout": "other-2",
+  "unseen_layout": false,
+  "answers": {
+   "paper_type": "other",
+   "item": null,
+   "shop": "Greenfield Library",
+   "amount": null,
+   "purchase_date": "2026-01-31",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "031.jpg",
+  "look": "photo",
+  "layout": "other-3",
+  "unseen_layout": true,
+  "answers": {
+   "paper_type": "other",
+   "item": null,
+   "shop": "Hilltop Primary School",
+   "amount": null,
+   "purchase_date": "2026-01-23",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "032.jpg",
+  "look": "photo",
+  "layout": "warranty-3",
+  "unseen_layout": true,
+  "answers": {
+   "paper_type": "warranty",
+   "item": "Wireless Headphones",
+   "shop": "Brightleaf Audio",
+   "amount": null,
+   "purchase_date": "2024-11-18",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": 18,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "033.jpg",
+  "look": "hard",
+  "layout": "receipt-3",
+  "unseen_layout": true,
+  "answers": {
+   "paper_type": "receipt",
+   "item": "Ceiling Fan",
+   "shop": "Maple Lane Traders",
+   "amount": "51296.34",
+   "purchase_date": "2024-02-10",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": false
+  }
+ },
+ {
+  "file": "034.pdf",
+  "look": "pdf",
+  "layout": "receipt-4",
+  "unseen_layout": true,
+  "answers": {
+   "paper_type": "receipt",
+   "item": "Bluetooth Speaker",
+   "shop": "Orchid Furnishings",
+   "amount": "35671.96",
+   "purchase_date": "2024-01-25",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": 60,
+   "is_paid": false
+  }
+ },
+ {
+  "file": "035.jpg",
+  "look": "clean",
+  "layout": "warranty-3",
+  "unseen_layout": true,
+  "answers": {
+   "paper_type": "warranty",
+   "item": "Wireless Headphones",
+   "shop": "Zephyr Cooling Systems",
+   "amount": null,
+   "purchase_date": "2026-05-09",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": 12,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "036.jpg",
+  "look": "photo",
+  "layout": "warranty-4",
+  "unseen_layout": true,
+  "answers": {
+   "paper_type": "warranty",
+   "item": "Wireless Headphones",
+   "shop": "Zephyr Cooling Systems",
+   "amount": null,
+   "purchase_date": "2026-07-07",
+   "due_date": null,
+   "expiry_date": "2027-01-07",
+   "warranty_months": 6,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "037.jpg",
+  "look": "photo",
+  "layout": "insurance-3",
+  "unseen_layout": true,
+  "answers": {
+   "paper_type": "insurance",
+   "item": "Family Health Cover",
+   "shop": "Harbourline Insurance",
+   "amount": "68073.02",
+   "purchase_date": "2024-06-12",
+   "due_date": null,
+   "expiry_date": "2025-06-12",
+   "warranty_months": null,
+   "is_paid": true
+  }
+ },
+ {
+  "file": "038.jpg",
+  "look": "hard",
+  "layout": "insurance-4",
+  "unseen_layout": true,
+  "answers": {
+   "paper_type": "insurance",
+   "item": "Two Wheeler Insurance",
+   "shop": "Evergreen Assurance",
+   "amount": "38228.46",
+   "purchase_date": "2024-11-24",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": false
+  }
+ },
+ {
+  "file": "039.pdf",
+  "look": "pdf",
+  "layout": "other-1",
+  "unseen_layout": false,
+  "answers": {
+   "paper_type": "other",
+   "item": null,
+   "shop": "Greenfield Library",
+   "amount": null,
+   "purchase_date": "2025-05-13",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "040.jpg",
+  "look": "clean",
+  "layout": "insurance-3",
+  "unseen_layout": true,
+  "answers": {
+   "paper_type": "insurance",
+   "item": "Two Wheeler Insurance",
+   "shop": "Harbourline Insurance",
+   "amount": "58997.64",
+   "purchase_date": "2025-09-23",
+   "due_date": null,
+   "expiry_date": "2026-09-23",
+   "warranty_months": null,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "041.jpg",
+  "look": "photo",
+  "layout": "bill-2",
+  "unseen_layout": false,
+  "answers": {
+   "paper_type": "bill",
+   "item": "Mobile Postpaid",
+   "shop": "Tallpine Mobile",
+   "amount": "3660.36",
+   "purchase_date": "2026-11-05",
+   "due_date": "2026-11-15",
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "042.jpg",
+  "look": "photo",
+  "layout": "receipt-3",
+  "unseen_layout": true,
+  "answers": {
+   "paper_type": "receipt",
+   "item": "Washing Machine 7kg",
+   "shop": "Copperfield Digital",
+   "amount": "11891.42",
+   "purchase_date": "2025-09-21",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": true
+  }
+ },
+ {
+  "file": "043.jpg",
+  "look": "hard",
+  "layout": "warranty-0",
+  "unseen_layout": false,
+  "answers": {
+   "paper_type": "warranty",
+   "item": "Cordless Drill",
+   "shop": "Zephyr Cooling Systems",
+   "amount": null,
+   "purchase_date": "2026-04-12",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": 12,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "044.pdf",
+  "look": "pdf",
+  "layout": "warranty-1",
+  "unseen_layout": false,
+  "answers": {
+   "paper_type": "warranty",
+   "item": "Split Air Conditioner 1.5T",
+   "shop": "Ironwood Tools",
+   "amount": null,
+   "purchase_date": "2024-07-31",
+   "due_date": null,
+   "expiry_date": "2027-07-31",
+   "warranty_months": 36,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "045.jpg",
+  "look": "clean",
+  "layout": "bill-4",
+  "unseen_layout": true,
+  "answers": {
+   "paper_type": "bill",
+   "item": "Water",
+   "shop": "Riverbend Water Dept",
+   "amount": "56058.26",
+   "purchase_date": "2024-10-12",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "046.jpg",
+  "look": "photo",
+  "layout": "bill-4",
+  "unseen_layout": true,
+  "answers": {
+   "paper_type": "bill",
+   "item": "Mobile Postpaid",
+   "shop": "Tallpine Mobile",
+   "amount": "57562.76",
+   "purchase_date": "2024-01-21",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "047.jpg",
+  "look": "photo",
+  "layout": "receipt-4",
+  "unseen_layout": true,
+  "answers": {
+   "paper_type": "receipt",
+   "item": "Ceiling Fan",
+   "shop": "Copperfield Digital",
+   "amount": "14434.32",
+   "purchase_date": "2025-01-07",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": 18,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "048.jpg",
+  "look": "hard",
+  "layout": "warranty-3",
+  "unseen_layout": true,
+  "answers": {
+   "paper_type": "warranty",
+   "item": "Microwave Oven",
+   "shop": "Brightleaf Audio",
+   "amount": null,
+   "purchase_date": "2026-06-25",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": 36,
+   "is_paid": null
+  }
+ },
+ {
+  "file": "049.pdf",
+  "look": "pdf",
+  "layout": "receipt-4",
+  "unseen_layout": true,
+  "answers": {
+   "paper_type": "receipt",
+   "item": "Running Shoes",
+   "shop": "Maple Lane Traders",
+   "amount": "23664.28",
+   "purchase_date": "2026-03-12",
+   "due_date": null,
+   "expiry_date": null,
+   "warranty_months": null,
+   "is_paid": true
+  }
+ }
+]

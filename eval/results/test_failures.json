@@ -1,0 +1,83 @@
+[
+ {
+  "file": "009.pdf",
+  "look": "pdf",
+  "layout": "other-4",
+  "field": "paper_type",
+  "problem": "wrong",
+  "truth": "other",
+  "got": "warranty"
+ },
+ {
+  "file": "013.jpg",
+  "look": "hard",
+  "layout": "warranty-4",
+  "field": "expiry_date",
+  "problem": "invented",
+  "truth": null,
+  "got": "2026-02-09"
+ },
+ {
+  "file": "019.pdf",
+  "look": "pdf",
+  "layout": "insurance-4",
+  "field": "expiry_date",
+  "problem": "invented",
+  "truth": null,
+  "got": "2025-08-17"
+ },
+ {
+  "file": "021.jpg",
+  "look": "photo",
+  "layout": "other-4",
+  "field": "paper_type",
+  "problem": "wrong",
+  "truth": "other",
+  "got": "warranty"
+ },
+ {
+  "file": "022.jpg",
+  "look": "photo",
+  "layout": "other-4",
+  "field": "paper_type",
+  "problem": "wrong",
+  "truth": "other",
+  "got": "warranty"
+ },
+ {
+  "file": "023.jpg",
+  "look": "hard",
+  "layout": "warranty-4",
+  "field": "warranty_months",
+  "problem": "invented",
+  "truth": null,
+  "got": 12
+ },
+ {
+  "file": "038.jpg",
+  "look": "hard",
+  "layout": "insurance-4",
+  "field": "is_paid",
+  "problem": "missed",
+  "truth": false,
+  "got": null
+ },
+ {
+  "file": "042.jpg",
+  "look": "photo",
+  "layout": "receipt-3",
+  "field": "amount",
+  "problem": "missed",
+  "truth": "11891.42",
+  "got": null
+ },
+ {
+  "file": "046.jpg",
+  "look": "photo",
+  "layout": "bill-4",
+  "field": "amount",
+  "problem": "missed",
+  "truth": "57562.76",
+  "got": null
+ }
+]
