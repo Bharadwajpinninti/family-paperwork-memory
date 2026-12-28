@@ -8,7 +8,7 @@ remembers due dates and expiries. Everything runs on your own computer.
 the same AI got 68% and made up 100 values. The app made up 3.
 
 [What it does](#what-it-does) · [Requirements](#requirements) · [Set up](#set-up-mac) ·
-[Demo](#demo-3-minutes) · [Results](#results) · [How it works](#how-it-works) · [Privacy](#privacy)
+[Demo](#demo-3-minutes) · [Results](#results) · [How it works](#how-it-works) · [Online demo](#online-demo) · [Privacy](#privacy)
 
 ## What it does
 
@@ -132,6 +132,7 @@ the user is left with an empty box instead of a wrong number.
 - One person wrote both the layouts and the app, and 50 papers is a small test.
 - English only. The question-answering part was tried by hand, not measured.
 - Not done yet: the comparison with a local vision model.
+- The online demo uses a different AI. These numbers are not its score.
 
 ## How it works
 
@@ -158,6 +159,7 @@ photo or PDF -> OCR (Tesseract) -> AI (qwen3:8b) -> Python check -> you confirm 
 | `app/overview.py` | Coming up, and monthly spending |
 | `app/questions.py` | Answers questions |
 | `app/reminders.py` | Reminder emails |
+| `online/demo.py`, `app/cloud_ai.py` | The public demo and its cloud AI |
 | `eval/` | Dummy papers, training and scoring |
 
 ## Email reminders (optional)
@@ -169,7 +171,7 @@ amount and date, so those details leave your computer through your mail provider
 ## Tests and measurements
 
 ```bash
-uv run pytest                             # 67 tests
+uv run pytest                             # 78 tests
 uv run python -m eval.make_papers         # make the dummy papers
 uv run python -m eval.train_classifier    # train the classifier
 uv run python -m eval.run_eval dev        # practice papers
@@ -178,7 +180,31 @@ uv run python -m eval.run_eval test       # final score, about 5 minutes
 
 Improve the app using `dev` only. Tuning on `test` would make its score meaningless.
 
+## Online demo
+
+`online/demo.py` is a public version of the same app for trying it with dummy papers.
+
+| | On your Mac | Online demo |
+|---|---|---|
+| AI | qwen3:8b, on your computer | Qwen 3.8 27B, on Groq's servers |
+| Papers | Kept in `private_data/` | Temporary, separate for each visitor |
+| Reminder emails | Optional | Off |
+| Limit | None | 90 AI requests a day |
+
+**To deploy it for free:**
+
+1. Create an API key at [console.groq.com](https://console.groq.com).
+2. At [share.streamlit.io](https://share.streamlit.io), create an app from this repository with
+   the main file `online/demo.py` and Python 3.12.
+3. In **Advanced settings → Secrets**, add `GROQ_API_KEY = "your key"`. Never put it in Git.
+
+`packages.txt` tells Streamlit to install Tesseract. To measure the demo's AI on the test
+papers, put the key in `.env` and run `uv run python -m eval.run_online test`.
+
 ## Privacy
+
+This is about the Mac version. The online demo sends the words on a paper to Groq.
+
 
 Papers and the database stay in `private_data/`, which Git ignores along with `.env`. The
 app accepts connections from this computer only.

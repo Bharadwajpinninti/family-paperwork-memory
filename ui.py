@@ -4,17 +4,22 @@ import json
 import os
 import time
 from datetime import date
+from pathlib import Path
+from uuid import uuid4
 
 import httpx
 import pandas as pd
 import pypdfium2 as pdfium
 import streamlit as st
 
+from app.cloud_ai import online
 from app.dates import calculate_expiry, find_date_warnings
 from app.models import DateSource, PaperType
+from app.ocr import page_scale
 from app.review import QUESTIONS, missing_dates, source_of
 
 API = os.getenv("PAPERWORK_API", "http://127.0.0.1:8000")
+SAMPLES = Path(__file__).parent / "sample_papers"
 TYPES = [t.value for t in PaperType]
 PAID = {"Not known": None, "Paid": True, "Not paid": False}
 DATE_FIELDS = ("purchase_date", "due_date", "expiry_date")
@@ -40,9 +45,13 @@ def call(method: str, path: str, **options):
     """Send a request to the back end. On a problem, show it and return None."""
     try:
         wait_for_back_end()
-        response = httpx.request(method, API + path, timeout=240, **options)
+        headers = {}
+        if online():  # keeps each demo visitor's papers apart
+            headers["X-Visitor"] = st.session_state.setdefault("visitor", uuid4().hex)
+        response = httpx.request(method, API + path, timeout=240, headers=headers, **options)
     except httpx.HTTPError:
-        st.error("The back end isn't answering. Close the app and open start.command again.")
+        st.error("The back end isn't answering. " + (
+            "Please refresh the page." if online() else "Close the app and open start.command again."))
         return None
     if response.is_error:
         try:
@@ -77,7 +86,8 @@ def show_file(content: bytes, is_pdf: bool) -> None:
         return
     with pdfium.PdfDocument(content) as pdf:
         for i in range(min(len(pdf), 5)):
-            st.image(pdf[i].render(scale=2).to_pil(), width="stretch")
+            page = pdf[i]
+            st.image(page.render(scale=page_scale(page, 2)).to_pil(), width="stretch")
 
 
 def flash(message: str) -> None:
@@ -163,6 +173,8 @@ def home_page() -> None:
     events = response.json()
     if not events:
         st.success("Nothing is due or expiring in this period.")
+        if online():
+            st.caption("New here? Open **Add a paper** and try a sample.")
     for event in events:
         left = event["days_left"]
         with st.container(border=True):
@@ -188,22 +200,31 @@ def add_page() -> None:
     turn = st.session_state.setdefault("add_turn", 0)
     upload = st.file_uploader("Choose a photo or PDF", type=["jpg", "jpeg", "png", "pdf"],
                               key=f"upload_{turn}")
-    if upload is None:
-        st.caption("The file is read on this computer. Nothing is saved until you press Save.")
+    sample = None
+    if online() and upload is None:
+        sample = st.selectbox("Or try a sample paper", sorted(SAMPLES.iterdir()), index=None,
+                              format_func=lambda path: path.stem[2:].replace("_", " ").capitalize(),
+                              placeholder="Choose a sample", key=f"sample_{turn}")
+    if upload is None and sample is None:
+        where = "" if online() else "The file is read on this computer. "
+        st.caption(where + "Nothing is saved until you press Save.")
         return
 
-    content = upload.getvalue()
-    if st.session_state.get("read_id") != upload.file_id:
+    if upload is not None:
+        name, content, file_id = upload.name, upload.getvalue(), upload.file_id
+    else:
+        name, content, file_id = sample.name, sample.read_bytes(), f"{turn}_{sample.stem}"
+    if st.session_state.get("read_id") != file_id:
         with st.spinner("Reading your paper…"):
-            response = call("POST", "/read", files={"file": (upload.name, content)})
+            response = call("POST", "/read", files={"file": (name, content)})
         if response is None:
             return
-        st.session_state["read_id"], st.session_state["reading"] = upload.file_id, response.json()
+        st.session_state["read_id"], st.session_state["reading"] = file_id, response.json()
     reading = st.session_state["reading"]
 
     picture, form = st.columns([1, 2], gap="medium")
     with picture:
-        show_file(content, upload.name.lower().endswith(".pdf"))
+        show_file(content, name.lower().endswith(".pdf"))
         with st.expander("Words found in the file"):
             st.text(reading["text"] or "None")
     with form:
@@ -211,11 +232,11 @@ def add_page() -> None:
         if reading["problem"]:
             st.warning(reading["problem"])
         start = dict(reading["details"])
-        for name in DATE_FIELDS:
-            start[f"{name}_source"] = "written" if start[name] else None
-        confirmed = paper_form(start, f"add_{upload.file_id}", "Save")
+        for field in DATE_FIELDS:
+            start[f"{field}_source"] = "written" if start[field] else None
+        confirmed = paper_form(start, f"add_{file_id}", "Save")
         if confirmed and call("POST", "/papers", data={"paper": json.dumps(confirmed)},
-                              files={"file": (upload.name, content)}):
+                              files={"file": (name, content)}):
             st.session_state["add_turn"] += 1
             flash("Saved.")
             st.rerun()
@@ -321,6 +342,10 @@ page = st.navigation([
     st.Page(ask_page, title="Ask", icon=":material/chat:"),
     st.Page(spending_page, title="Spending", icon=":material/bar_chart:"),
 ])
+if online():
+    st.info("**Online demo: please use dummy papers only.** The words on a paper are sent to an AI "
+            "service (Groq). Only you can see what you save. It is temporary, and refreshing the page "
+            "starts again. The full version runs privately on your own computer.")
 if message := st.session_state.pop("flash", None):
     st.toast(message)
 page.run()

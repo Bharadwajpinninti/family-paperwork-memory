@@ -1,0 +1,83 @@
+[
+ {
+  "file": "003.jpg",
+  "look": "hard",
+  "layout": "bill-2",
+  "field": "amount",
+  "problem": "wrong",
+  "truth": "56407.54",
+  "got": "6407.54"
+ },
+ {
+  "file": "003.jpg",
+  "look": "hard",
+  "layout": "bill-2",
+  "field": "purchase_date",
+  "problem": "wrong",
+  "truth": "2025-07-31",
+  "got": "2028-07-31"
+ },
+ {
+  "file": "004.pdf",
+  "look": "pdf",
+  "layout": "bill-0",
+  "field": "shop",
+  "problem": "wrong",
+  "truth": "Example Fibre Net",
+  "got": "Fibre Net"
+ },
+ {
+  "file": "005.jpg",
+  "look": "clean",
+  "layout": "insurance-0",
+  "field": "item",
+  "problem": "missed",
+  "truth": "Health Insurance",
+  "got": null
+ },
+ {
+  "file": "011.jpg",
+  "look": "photo",
+  "layout": "insurance-2",
+  "field": "shop",
+  "problem": "missed",
+  "truth": "Sample Life Assurance",
+  "got": null
+ },
+ {
+  "file": "012.jpg",
+  "look": "photo",
+  "layout": "receipt-1",
+  "field": "amount",
+  "problem": "missed",
+  "truth": "19481.18",
+  "got": null
+ },
+ {
+  "file": "015.jpg",
+  "look": "clean",
+  "layout": "insurance-0",
+  "field": "item",
+  "problem": "wrong",
+  "truth": "Health Insurance",
+  "got": "Sample Life Assurance Health Insurance Policy"
+ },
+ {
+  "file": "015.jpg",
+  "look": "clean",
+  "layout": "insurance-0",
+  "field": "shop",
+  "problem": "missed",
+  "truth": "Sample Life Assurance",
+  "got": null
+ },
+ {
+  "file": "015.jpg",
+  "look": "clean",
+  "layout": "insurance-0",
+  "field": "amount",
+  "problem": "missed",
+  "truth": "35901.50",
+  "got": null
+ }
+]

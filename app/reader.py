@@ -5,6 +5,7 @@ from pathlib import Path
 import ollama
 
 from app.classifier import predict_type
+from app.cloud_ai import AIProblem
 from app.extract_llm import extract
 from app.models import ExtractedPaper, PaperType
 from app.ocr import read_text
@@ -31,6 +32,8 @@ def read_paper(path: Path) -> dict:
     else:
         try:
             details = read_details(text)
+        except AIProblem as error:
+            problem = f"{error} You can still fill in the details yourself."
         except (ConnectionError, ollama.ResponseError, ollama.RequestError, OSError):
             problem = "The AI (Ollama) isn't running, so please fill in the details yourself."
 

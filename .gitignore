@@ -5,6 +5,7 @@ private_data/
 .env
 .env.*
 !.env.example
+secrets.toml
 
 # Python
 .venv/

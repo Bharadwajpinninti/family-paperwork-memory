@@ -5,6 +5,7 @@ import json
 import ollama
 from pydantic import ValidationError
 
+from app.cloud_ai import ask_cloud, online
 from app.models import ExtractedPaper
 from app.text_tools import find_amounts, find_dates
 
@@ -89,6 +90,8 @@ def drop_unsupported(paper: ExtractedPaper, text: str) -> ExtractedPaper:
 
 def ask_model(prompt: str, content: str, schema: dict, model: str = MODEL,
               images: list[bytes] | None = None) -> str:
+    if online():  # only the public demo
+        return ask_cloud(prompt, content, schema)
     message = {"role": "user", "content": content}
     if images:
         message["images"] = images

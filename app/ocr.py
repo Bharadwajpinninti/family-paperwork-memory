@@ -20,6 +20,11 @@ if Path("/opt/homebrew/bin/tesseract").exists():
     pytesseract.pytesseract.tesseract_cmd = "/opt/homebrew/bin/tesseract"
 
 
+def page_scale(page, wanted: float) -> float:
+    """Shrink very large PDF pages, so that one file can't fill the memory."""
+    return min(wanted, 5000 / max(page.get_size()))
+
+
 def load_pages(path: Path) -> list[Image.Image]:
     """Return each page of the file as a picture."""
     if path.suffix.lower() in IMAGE_TYPES:
@@ -28,7 +33,9 @@ def load_pages(path: Path) -> list[Image.Image]:
             return [ImageOps.exif_transpose(image).convert("RGB")]
     with pdfium.PdfDocument(path) as pdf:
         count = min(len(pdf), MAX_PDF_PAGES)
-        return [pdf[i].render(scale=300 / 72).to_pil().convert("RGB") for i in range(count)]
+        pages = [pdf[i] for i in range(count)]
+        return [page.render(scale=page_scale(page, 300 / 72)).to_pil().convert("RGB")
+                for page in pages]
 
 
 def straighten(grey: Image.Image) -> Image.Image:
